@@ -45,6 +45,18 @@ Se abre un **boceto** nuevo y se activa el banco de trabajo **sketcher**
 
 ![](https://github.com/Obijuan/Freecad-Mechanical/blob/main/wiki/Ejemplo-2D-01-03-sketch.png)  
 
+Pinchamos en el icono para dibujar un **rectángulo**. Pinchamos en el origen para situar ahí el
+extremo inferior izquierdo del rectángulo. A continuación metemos la dimensión horizontal: 9 y le damos
+al **tab**. Ahora metemos la dimensión vertical: 4 y damos al **enter**
+
+Se nos dibuja el rectángulo
+
+![](https://github.com/Obijuan/Freecad-Mechanical/blob/main/wiki/Ejemplo-2D-01-04-sketch.png)  
+
+En esta **animación** vemos el proceso completo:
+
+
+
 ### Ejercicio EX-001
 
 ![](https://github.com/Obijuan/Freecad-Mechanical/blob/main/2D/SVG/Ex-2D-001.svg)  
