@@ -94,6 +94,10 @@ Pinchamos en el icono de **Insertar una página por defecto**
 
 ![](https://github.com/Obijuan/Freecad-Mechanical/blob/main/wiki/Ejemplo-2D-01-09-techdraw-blank.png)  
 
+Se nos abre una **pestaña nueva**, al lado de la de nuestro documento, con un fondo blanco: Es la hoja (Din A4) sobre la que dibujar el plano.  También veremos que aparece un elemento nuevo en nuestro **árbol de operaciones**: es nuestra página donde se dibujarán los planos
+
+![](https://github.com/Obijuan/Freecad-Mechanical/blob/main/wiki/Ejemplo-2D-01-10-techdraw-blank.png)  
+
 🚧 TODO 🚧  
 (DEBUG)  
 
