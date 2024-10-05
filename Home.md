@@ -4,6 +4,7 @@
 
 * [Introducción](#introducci%C3%B3n)    
 * [Diseño 2D](#dise%C3%B1o-2d)  
+  * [Ejercicio EX-001](#ejercicio-ex-001)  
 
 # Introducción
 
