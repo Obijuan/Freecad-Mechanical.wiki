@@ -9,7 +9,7 @@
       * [Paso 1: Boceto en blanco sobre plano xy](#paso-1-boceto-en-blanco-sobre-plano-xy)  
       * [Paso 2: Dibujar el rectángulo](#paso-2-dibujar-el-rect%C3%A1ngulo)  
       * [Paso 3: Terminar el boceto](#paso-3-terminar-el-boceto)  
-      * [Paso 4: Creando plano en blanco](#paso-4-1-creando-plano-en-blanco)  
+      * [Paso 4-1: Creando plano en blanco](#paso-4-1-creando-plano-en-blanco)  
     * [Ejercicio EX-001](#ejercicio-ex-001)  
     * [Ejercicio Ex-002](#ejercicio-ex-002)  
     * [Ejercicio Ex-003](#ejercicio-ex-003)  
