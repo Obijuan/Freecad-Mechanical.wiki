@@ -184,6 +184,9 @@ Centramos la vista. Así es como nos queda
 
 Hacemos zoom para ampliar el rectángulo
 
+![](https://github.com/Obijuan/Freecad-Mechanical/blob/main/wiki/Ejemplo-2D-01-23-techdraw-view.png)  
+
+#### Paso 8: Acotar la pieza
 
 🚧 TODO 🚧  
 (DEBUG)  
