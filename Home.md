@@ -137,6 +137,12 @@ Ya estamos listos para dibujar los planos en nuetra hoja!
 
 #### Paso 5: xxx
 
+Los planos son **proyecciones** de nuestras piezas, a los que se le añaden las **medidas** necesarias para caracterizar la pieza y que pueda ser fabricada. En los planos encontramos de manera condensada todo lo necesario para entender y fabricar la pieza, así como diseñar otras piezas que vayan acopladas a ella
+
+Como estamos ahora haciendo **Dibujo 2D**, en nuestros planos sólo habrá una **única vista**, que denominamos **vista superior** o **planta**
+
+El primer paso es **generar esta vista**. Para ello **seleccionamos** el **boceto** y pinchamos en el botón de **Insertar una vista en la página actual** 
+
 ![](https://github.com/Obijuan/Freecad-Mechanical/blob/main/wiki/Ejemplo-2D-01-16-techdraw-view.png)  
 
 🚧 TODO 🚧  
