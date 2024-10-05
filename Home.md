@@ -27,7 +27,7 @@ Los diseños 2D están resuelto mediante **bocetos** con restricciones, realizad
 
 ![](https://github.com/Obijuan/Freecad-Mechanical/blob/main/2D/SVG/Ex-2D-002.svg)  
 
-🚧 TODO 🚧
+🚧 TODO 🚧  
 (DEBUG)  
 
 # Créditos
