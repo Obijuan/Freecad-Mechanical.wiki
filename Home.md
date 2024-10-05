@@ -35,7 +35,7 @@ Según la pieza, también nos interesa utilizar la restricción de **coincidenci
 
 Comenzamos por el ejemplo más sencillo posible: un **rectángulo** de **9 x 4**. Lo creamos en un *sketch* en el **plano xy**. 
 
-#### Paso 1: Banco de trabajo Part
+#### Paso 1: Boceto en blanco sobre plano xy
 
 Partimos del banco de trabajo **Part** y pinchamos en el icono de **crear sketch**
 
