@@ -107,6 +107,14 @@ FreeCad incorpora varias plantillas que podemos usar. Partimos de diseño inicia
 
 ![](https://github.com/Obijuan/Freecad-Mechanical/blob/main/wiki/Ejemplo-2D-01-11-techdraw-template-freecad.png)  
 
+Seleccionamos entre las plantillas que trae Freecad. Cualquiera de ellas nos vale. Por ejemplo **A4_Landscape_ISO5457_ninimal**, para tener una de tamaño Din-A4 y con un cajetín con información reducida
+
+![](https://github.com/Obijuan/Freecad-Mechanical/blob/main/wiki/Ejemplo-2D-01-12-techdraw-template-freecad.png)  
+
+Esta es la hoja que nos aparece:
+
+![](https://github.com/Obijuan/Freecad-Mechanical/blob/main/wiki/Ejemplo-2D-01-13-techdraw-template-freecad.png)  
+
 🚧 TODO 🚧  
 (DEBUG)  
 
