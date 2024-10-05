@@ -133,6 +133,10 @@ Se nos crea una nueva página, con nuestra plantilla:
 
 ![](https://github.com/Obijuan/Freecad-Mechanical/blob/main/wiki/Ejemplo-2D-01-15-techdraw-template-freecad.png)  
 
+Ya estamos listos para dibujar los planos en nuetra hoja!
+
+#### Paso 5: xxx
+
 🚧 TODO 🚧  
 (DEBUG)  
 
