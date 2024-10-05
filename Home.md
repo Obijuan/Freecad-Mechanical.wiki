@@ -6,6 +6,7 @@
 * [Diseño 2D](#dise%C3%B1o-2d)  
   * [Ejercicio EX-001](#ejercicio-ex-001)  
   * [Ejercicio Ex-002](#ejercicio-ex-002)  
+  * [Ejercicio Ex-003](#ejercicio-ex-003)  
 
 # Introducción
 
