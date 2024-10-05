@@ -55,7 +55,11 @@ Se nos dibuja el rectángulo
 
 En esta **animación** vemos el proceso completo:
 
+![](https://github.com/Obijuan/Freecad-Mechanical/blob/main/wiki/Ejemplo-2D-01-05-sketch.gif)  
 
+Una vez terminado el boceto pinchamos en **close**
+
+![](https://github.com/Obijuan/Freecad-Mechanical/blob/main/wiki/Ejemplo-2D-01-06-sketch.png)  
 
 ### Ejercicio EX-001
 
