@@ -21,4 +21,18 @@ Los diseños 2D están resuelto mediante **bocetos** con restricciones, realizad
 * Los diseños utilizados son los que hay en el libro "Autocad Mechanical", de Sachidanand Jha
 * La idea de utilizar este libro, y de rehacer todos los dibujos en FreeCAD, la he tomado de [Katt Kushol](https://www.youtube.com/@kattkushol). En su canal tiene [un tutorial de Freecad](https://www.youtube.com/watch?v=WfXCvUl2xa4&list=PLz5XWKJ2sWPgoU-2KBoOh2QUXn1Nij3xY) donde enseña cómo diseñar en Freecad modelos 3D tomados de este libro. ¡Muchas gracias!
 
+# Autor
+
+* [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/Common/Logo-urjc-gsyc.svg)
+
+# Licencia
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/Common/Logo-cc-by-sa.svg)  
+
+# Enlaces
+
+* [Universidad Rey Juan Carlos de Madrid](https://www.urjc.es/)
+* [Escuela de Ingeniería de Fuenlabrada (URJC)](https://www.urjc.es/universidad/facultades/escuela-de-ingenieria-de-fuenlabrada)  
 
