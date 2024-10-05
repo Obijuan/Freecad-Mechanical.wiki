@@ -146,6 +146,30 @@ El primer paso es **generar esta vista**. Para ello **seleccionamos** el **bocet
 
 ![](https://github.com/Obijuan/Freecad-Mechanical/blob/main/wiki/Ejemplo-2D-01-16-techdraw-view.png)  
 
+Se nos crea una vista nueva, que por defecto es **la vista frontal**. Esta vista se dibuja en la hoja, y también aparece en **el árbol de operaciones**
+
+En la **ventana de tareas** de la derecha muestran diferentes opciones para **configurar la vista**
+
+![](https://github.com/Obijuan/Freecad-Mechanical/blob/main/wiki/Ejemplo-2D-01-17-techdraw-view.png)  
+
+Por defecto se proyecta la **vista frontal**, que en este caso es una única línea. Además se dibujan los dos extremos de la línea (puntos gordos) y el nombre, aunque con un tamaño pequeño
+
+Lo primero es **cambiar la vista a la superior**. Para ello pinchamos en **la flecha hacia abajo** para rota la pieza y verla desde la parte superior. Luego pulsamos en **OK**
+
+![](https://github.com/Obijuan/Freecad-Mechanical/blob/main/wiki/Ejemplo-2D-01-18-techdraw-view.png)  
+
+#### Paso 6: Cambiar la escala de la página
+
+Por defecto la página está a **escala 1:1**. Es decir, a **tamaño real**. Un milímetro de la hoja se corresponde con un milímetro real. Como el rectángulo tiene dimensiones 9 mm x 4 mm, lo vemos **muy pequeño**
+
+Para que en nuesto plano salga más ampliado, vamos a **aumentar la escala**. Pinchamos en **Page** en el árbol de operaciones. En la derecha vemos las propiedades de la página
+
+![](https://github.com/Obijuan/Freecad-Mechanical/blob/main/wiki/Ejemplo-2D-01-19-techdraw-view.png)  
+
+Cambiamos la escala a **10**. Ahora la vista se ve más grande:
+
+![](https://github.com/Obijuan/Freecad-Mechanical/blob/main/wiki/Ejemplo-2D-01-20-techdraw-view.png)  
+
 🚧 TODO 🚧  
 (DEBUG)  
 
