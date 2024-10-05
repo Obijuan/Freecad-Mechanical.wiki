@@ -118,6 +118,21 @@ Esta es la hoja que nos aparece:
 
 #### Paso 4-3: Creando plano a partir de una plantilla personalizada
 
+La tercera opción es crear un plano usando una **plantilla personalizada**, que hemos creado nosotros. Las plantillas son **ficheros SVG**, y que por tanto podemos crear fácilmente con **Inkscape**
+
+Para utilizar nuestra plantillas basta con crear una primero. En esta documentación se usan estas dos plantillas personalizadas:
+
+* [Freecad-Mechanical-A4.svg](https://github.com/Obijuan/Freecad-Mechanical/raw/refs/heads/main/2D/Template/Freecad-Mechanical-A4.svg): Para los ejercicios del libro **Autocad Mechanical**
+* [Freecad-Mechanical-A4.svg](https://github.com/Obijuan/Freecad-Mechanical/raw/refs/heads/main/2D/Template/Freecad-Mechanical-A4.svg): Para los ejemplos del tutorial
+
+Hay que pinchar en el icono de **Insertar una página usando una plantilla**, igual que en el apartado anterior, pero ahora navegamos al directorio donde tenemos nuestra plantilla:
+
+![](https://github.com/Obijuan/Freecad-Mechanical/blob/main/wiki/Ejemplo-2D-01-14-techdraw-template-freecad.png)  
+
+Se nos crea una nueva página, con nuestra plantilla:
+
+![](https://github.com/Obijuan/Freecad-Mechanical/blob/main/wiki/Ejemplo-2D-01-15-techdraw-template-freecad.png)  
+
 🚧 TODO 🚧  
 (DEBUG)  
 
