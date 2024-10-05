@@ -25,11 +25,11 @@ Los diseños 2D están resuelto mediante **bocetos** con restricciones, realizad
 
 * [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
 
-![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/Common/Logo-urjc-gsyc.svg)
+![](https://github.com/Obijuan/Freecad-Mechanical/blob/main/wiki/Logo-urjc-gsyc.svg)
 
 # Licencia
 
-![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/Common/Logo-cc-by-sa.svg)  
+![](https://github.com/Obijuan/Freecad-Mechanical/blob/main/wiki/Logo-cc-by-sa.svg)  
 
 # Enlaces
 
