@@ -1,4 +1,4 @@
-!](https://github.com/Obijuan/Freecad-Mechanical/blob/main/wiki/portada.svg)  
+![](https://github.com/Obijuan/Freecad-Mechanical/blob/main/wiki/portada.svg)  
 
 # Contenido
 
