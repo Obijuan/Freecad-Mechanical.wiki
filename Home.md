@@ -67,6 +67,8 @@ En esta **animación** vemos el proceso completo:
 
 Observamos que el boceto está de **color verde**. Esto significa que está **totalmente restringido**: No hay grados de libertad sin asignar. Por tanto el dibujo está **completamente especificado**
 
+#### Paso 3: Terminar el boceto
+
 Pinchamos en **close** para terminar
 
 ![](https://github.com/Obijuan/Freecad-Mechanical/blob/main/wiki/Ejemplo-2D-01-06-sketch.png)  
@@ -75,7 +77,12 @@ Esto nos lleva de nuevo al banco de trabajo **Part**
 
 ![](https://github.com/Obijuan/Freecad-Mechanical/blob/main/wiki/Ejemplo-2D-01-07-part.png)  
 
-Desde aquí haríamos la operación necesaria para construir nuestra pieza, como una extruxión. Pero de momento estamos aprendiendo a hacer dibujo técnico en 2D. Vamos a **dibujar los planos** de este rectángulo
+Desde aquí haríamos la operación necesaria para construir nuestra pieza, como una extruxión. Pero de momento no hacemos nada más
+
+
+TODO
+
+estamos aprendiendo a hacer dibujo técnico en 2D. Vamos a **dibujar los planos** de este rectángulo
 
 
 
