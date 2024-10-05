@@ -137,6 +137,8 @@ Ya estamos listos para dibujar los planos en nuetra hoja!
 
 #### Paso 5: xxx
 
+![](https://github.com/Obijuan/Freecad-Mechanical/blob/main/wiki/Ejemplo-2D-01-16-techdraw-view.png)  
+
 🚧 TODO 🚧  
 (DEBUG)  
 
