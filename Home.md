@@ -87,7 +87,11 @@ Vamos a dibujar **el plano** de este rectángulo. Para ello cambiamos al banco d
 
 ![](https://github.com/Obijuan/Freecad-Mechanical/blob/main/wiki/Ejemplo-2D-01-08-techdraw.png)  
 
+El plano lo creamos sobre **una hoja**, que opcionalmente puede crearse a partir de una **plantilla**. Vamos a probar 3 casos diferentes. Elije alguno de ellos para crear tus planos. En este primer caso creamos  **una hoja en blanco**, que no tiene ningún dibujo
 
+Pinchamos en el icono de **Insertar una página por defecto**
+
+![](https://github.com/Obijuan/Freecad-Mechanical/blob/main/wiki/Ejemplo-2D-01-09-techdraw-blank.png)  
 
 🚧 TODO 🚧  
 (DEBUG)  
