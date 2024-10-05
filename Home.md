@@ -135,7 +135,7 @@ Se nos crea una nueva página, con nuestra plantilla:
 
 Ya estamos listos para dibujar los planos en nuetra hoja!
 
-#### Paso 5: xxx
+#### Paso 5: Crear la vista superior
 
 Los planos son **proyecciones** de nuestras piezas, a los que se le añaden las **medidas** necesarias para caracterizar la pieza y que pueda ser fabricada. En los planos encontramos de manera condensada todo lo necesario para entender y fabricar la pieza, así como diseñar otras piezas que vayan acopladas a ella
 
