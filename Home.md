@@ -41,6 +41,10 @@ Seleccionamos el **plano xy** y pinchamos en **OK**
 
 ![](https://github.com/Obijuan/Freecad-Mechanical/blob/main/wiki/Ejemplo-2D-01-2-part.png)  
 
+Se abre un **boceto** nuevo y se activa el banco de trabajo **sketcher**
+
+![](https://github.com/Obijuan/Freecad-Mechanical/blob/main/wiki/Ejemplo-2D-01-03-sketch.png)  
+
 ### Ejercicio EX-001
 
 ![](https://github.com/Obijuan/Freecad-Mechanical/blob/main/2D/SVG/Ex-2D-001.svg)  
