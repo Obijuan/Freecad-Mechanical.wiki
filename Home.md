@@ -13,6 +13,7 @@
       * [Paso 4-2: Creando plano a partir de plantillas de FreeCad](#paso-4-2-creando-plano-a-partir-de-plantillas-de-freecad)  
       * [Paso 4-3: Creando plano a partir de una plantilla personalizada](#paso-4-3-creando-plano-a-partir-de-una-plantilla-personalizada)  
       * [Paso 5: Crear la vista superior](#paso-5-crear-la-vista-superior)  
+      * [Paso 6: Cambiar la escala de la página](#paso-6-cambiar-la-escala-de-la-p%C3%A1gina)  
     * [Ejercicio EX-001](#ejercicio-ex-001)  
     * [Ejercicio Ex-002](#ejercicio-ex-002)  
     * [Ejercicio Ex-003](#ejercicio-ex-003)  
