@@ -8,7 +8,7 @@
 
 * 2019: "Autocad Mechanical". Sachidanand Jha. Editorial CADin360
 
-En este repositorio estoy haciendo todos los ejercicios del libro "Autocad Mechanical" utilizando [FreeCAD 1.0 RC2](https://www.freecad.org/)  
+En este repositorio estoy haciendo todos los ejercicios del libro "Autocad Mechanical" utilizando [FreeCAD 1.0 RC2](https://www.freecad.org/). Todos los ficheros generados (Freecad, PDF y SVG) están disponibles con **licencia libre** en este repositorio  
 
 # Diseño 2D
 
