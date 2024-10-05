@@ -81,6 +81,12 @@ Esto nos lleva de nuevo al banco de trabajo **Part**
 Desde aquí haríamos la operación necesaria para construir nuestra pieza, como una extruxión. Pero de momento no hacemos nada más
 
 
+#### Paso 4: xxx
+
+Vamos a dibujar **el plano** de este rectángulo. Para ello cambiamos al banco de trabajo **TechDraw**
+
+![](https://github.com/Obijuan/Freecad-Mechanical/blob/main/wiki/Ejemplo-2D-01-08-techdraw.png)  
+
 TODO
 
 estamos aprendiendo a hacer dibujo técnico en 2D. Vamos a **dibujar los planos** de este rectángulo
