@@ -53,7 +53,7 @@ Se abre un **boceto** nuevo y se activa el banco de trabajo **sketcher**
 
 #### Paso 2: Dibujar el rectángulo
 
-Pinchamos en el icono para dibujar un **rectángulo**. Pinchamos en el origen para situar ahí el
+Pulsamos en el icono para dibujar un **rectángulo**. Después pinchamos en el **origen** para situar ahí el
 extremo inferior izquierdo del rectángulo. A continuación metemos la dimensión horizontal: 9 y le damos
 al **tab**. Ahora metemos la dimensión vertical: 4 y damos al **enter**
 
