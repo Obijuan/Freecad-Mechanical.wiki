@@ -33,7 +33,11 @@ Según la pieza, también nos interesa utilizar la restricción de **coincidenci
 
 ### Ejemplo 1: Rectángulo
 
-Comenzamos por el ejemplo más sencillo posible: un **rectángulo** de **4 x 9**. Lo creamos en un *sketch* en el **plano xy**. Partimos del banco de trabajo **Part** y pinchamos en el icono de **crear sketch**
+Comenzamos por el ejemplo más sencillo posible: un **rectángulo** de **9 x 4**. Lo creamos en un *sketch* en el **plano xy**. 
+
+#### Paso 1: Banco de trabajo Part
+
+Partimos del banco de trabajo **Part** y pinchamos en el icono de **crear sketch**
 
 ![](https://github.com/Obijuan/Freecad-Mechanical/blob/main/wiki/Ejemplo-2D-01-1-part.png)  
 
