@@ -81,7 +81,7 @@ Esto nos lleva de nuevo al banco de trabajo **Part**
 Desde aquí haríamos la operación necesaria para construir nuestra pieza, como una extruxión. Pero de momento no hacemos nada más
 
 
-#### Paso 4: Creando plano en blanco
+#### Paso 4-1: Creando plano en blanco
 
 Vamos a dibujar **el plano** de este rectángulo. Para ello cambiamos al banco de trabajo **TechDraw**
 
