@@ -115,6 +115,8 @@ Esta es la hoja que nos aparece:
 
 ![](https://github.com/Obijuan/Freecad-Mechanical/blob/main/wiki/Ejemplo-2D-01-13-techdraw-template-freecad.png)  
 
+#### Paso 4-3: Creando plano a partir de una plantilla personalizada
+
 🚧 TODO 🚧  
 (DEBUG)  
 
