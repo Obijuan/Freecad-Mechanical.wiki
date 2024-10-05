@@ -25,25 +25,27 @@ Los diseños 2D están resuelto mediante **bocetos** con restricciones, realizad
 
 ## Dibujos con líneas verticales y horizontales
 
-## Ejercicio EX-001
+### Ejercicio EX-001
 
 ![](https://github.com/Obijuan/Freecad-Mechanical/blob/main/2D/SVG/Ex-2D-001.svg)  
 
-## Ejercicio EX-002
+### Ejercicio EX-002
 
 ![](https://github.com/Obijuan/Freecad-Mechanical/blob/main/2D/SVG/Ex-2D-002.svg)  
 
-## Ejercicio EX-003
+### Ejercicio EX-003
 
 ![](https://github.com/Obijuan/Freecad-Mechanical/blob/main/2D/SVG/Ex-2D-003.svg)  
 
-## Ejercicio EX-004
+### Ejercicio EX-004
 
 ![](https://github.com/Obijuan/Freecad-Mechanical/blob/main/2D/SVG/Ex-2D-004.svg)  
 
-## Ejercicio EX-005
+### Ejercicio EX-005
 
 ![](https://github.com/Obijuan/Freecad-Mechanical/blob/main/2D/SVG/Ex-2D-005.svg)  
+
+## TODO
 
 ## Ejercicio EX-006
 
