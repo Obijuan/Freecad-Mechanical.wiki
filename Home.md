@@ -98,6 +98,14 @@ Se nos abre una **pestaña nueva**, al lado de la de nuestro documento, con un f
 
 ![](https://github.com/Obijuan/Freecad-Mechanical/blob/main/wiki/Ejemplo-2D-01-10-techdraw-blank.png)  
 
+#### Paso 4-2: Creando plano a partir de plantillas de Freecad
+
+En vez de una hoja en blanco podemos crear nuestros planos a partir de **una plantilla** que contiene **bordes** y **cajetines** para poner información sobre nuestro diseño. Normalmente los planos NO están en hojas en blanco, sino que se incluyen **cajetines** con información sobre la escala, el autor, la descripción de la pieza, la empresa, etc.
+
+FreeCad incorpora varias plantillas que podemos usar. Partimos de diseño inicial, donde todavía no hemos insertado nuestra hoja del plano y pinchamos en el icono **Insertar una página usando una plantilla**
+
+![](https://github.com/Obijuan/Freecad-Mechanical/blob/main/wiki/Ejemplo-2D-01-11-techdraw-template-freecad.png)  
+
 🚧 TODO 🚧  
 (DEBUG)  
 
