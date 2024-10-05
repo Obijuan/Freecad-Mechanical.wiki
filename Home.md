@@ -61,6 +61,12 @@ Una vez terminado el boceto pinchamos en **close**
 
 ![](https://github.com/Obijuan/Freecad-Mechanical/blob/main/wiki/Ejemplo-2D-01-06-sketch.png)  
 
+Esto nos lleva de nuevo al banco de trabajo **Part**
+
+Desde aquí haríamos la operación necesaria para construir nuestra pieza, como una extruxión. Pero de momento estamos aprendiendo a hacer dibujo técnico en 2D. Vamos a **dibujar los planos** de este rectángulo
+
+
+
 ### Ejercicio EX-001
 
 ![](https://github.com/Obijuan/Freecad-Mechanical/blob/main/2D/SVG/Ex-2D-001.svg)  
