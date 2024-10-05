@@ -25,6 +25,13 @@ Los diseños 2D están resuelto mediante **bocetos** con restricciones, realizad
 
 ## Dibujos con líneas verticales y horizontales
 
+Empezamos haciendo dibujos de piezas muy sencillas, que sólo están compuestas por **líneas verticales** y **horizontales**  
+La herramienta que utilizamos es la **multi-línea**, con la que dibujamos el perímetro. Activamos las **restriciones automáticas**. Las restricciones que usamos son las de **horizontalidad** y **verticalidad**. También usamos la herramienta de creación de cotas, tanto **verticales** como horizontales
+
+Según la pieza, también nos interesa utilizar la restricción de **coincidencia de un punto en una recta**. Esto nos permite **alinear** dos segmentos, tanto horizontales como verticales
+
+### Ejemplo 1: Rectángulo
+
 ### Ejercicio EX-001
 
 ![](https://github.com/Obijuan/Freecad-Mechanical/blob/main/2D/SVG/Ex-2D-001.svg)  
