@@ -12,6 +12,7 @@
       * [Paso 4-1: Creando plano en blanco](#paso-4-1-creando-plano-en-blanco)  
       * [Paso 4-2: Creando plano a partir de plantillas de FreeCad](#paso-4-2-creando-plano-a-partir-de-plantillas-de-freecad)  
       * [Paso 4-3: Creando plano a partir de una plantilla personalizada](#paso-4-3-creando-plano-a-partir-de-una-plantilla-personalizada)  
+      * [Paso 5: Crear la vista superior](#paso-5-crear-la-vista-superior)  
     * [Ejercicio EX-001](#ejercicio-ex-001)  
     * [Ejercicio Ex-002](#ejercicio-ex-002)  
     * [Ejercicio Ex-003](#ejercicio-ex-003)  
