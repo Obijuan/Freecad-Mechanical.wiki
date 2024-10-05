@@ -37,6 +37,10 @@ Comenzamos por el ejemplo más sencillo posible: un **rectángulo** de **4 x 9**
 
 ![](https://github.com/Obijuan/Freecad-Mechanical/blob/main/wiki/Ejemplo-2D-01-1-part.png)  
 
+Seleccionamos el **plano xy** y pinchamos en **OK**
+
+![](https://github.com/Obijuan/Freecad-Mechanical/blob/main/wiki/Ejemplo-2D-01-2-part.png)  
+
 ### Ejercicio EX-001
 
 ![](https://github.com/Obijuan/Freecad-Mechanical/blob/main/2D/SVG/Ex-2D-001.svg)  
