@@ -16,4 +16,9 @@ Los diseños 2D están resuelto mediante **bocetos** con restricciones, realizad
 
 🚧 TODO 🚧
 
+# Créditos
+
+* Los diseños utilizados son los que hay en el libro "Autocad Mechanical", de Sachidanand Jha
+* La idea de utilizar este libro, y de rehacer todos los dibujos en FreeCAD, la he tomado de [Katt Kushol](https://www.youtube.com/@kattkushol). En su canal tiene [un tutorial de Freecad](https://www.youtube.com/watch?v=WfXCvUl2xa4&list=PLz5XWKJ2sWPgoU-2KBoOh2QUXn1Nij3xY) donde enseña cómo diseñar en Freecad modelos 3D tomados de este libro. ¡Muchas gracias!
+
 
