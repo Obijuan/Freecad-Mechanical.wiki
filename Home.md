@@ -22,6 +22,8 @@ En este repositorio estoy haciendo todos los ejercicios del libro "Autocad Mecha
 
 Los diseños 2D están resuelto mediante **bocetos** con restricciones, realizados en los bancos de trabajo **Part** y **Sketcher**. Las láminas resueltas se han hecho con **TechDraw**, y se han exportado a **SVG** y **PDF**
 
+## Dibujos con líneas verticales y horizontales
+
 ## Ejercicio EX-001
 
 ![](https://github.com/Obijuan/Freecad-Mechanical/blob/main/2D/SVG/Ex-2D-001.svg)  
