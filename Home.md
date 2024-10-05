@@ -176,15 +176,20 @@ Cambiamos la escala a **10**. Ahora la vista se ve más grande:
 
 La vista dibujada en la página se puede mover y se puede situar en la posición que queramos. Basta con pinchar en su nombre **View** y arrastrarla. En esta **animación** la vemos en movimiento
 
-(Animación)  
+![](https://github.com/Obijuan/Freecad-Mechanical/blob/main/wiki/Ejemplo-2D-01-21-techdraw-view.gif)  
 
-Por defecto la fista se ve dentro de un cuadrado punteado, con su nombre y con los vértices como **puntos gordos**. Es en este modo donde podremos añadir sus dimensiones. Si pinchamos en el 
+Centramos la vista. Así es como nos queda
+
+![](https://github.com/Obijuan/Freecad-Mechanical/blob/main/wiki/Ejemplo-2D-01-22-techdraw-view.png)  
+
+Hacemos zoom para ampliar el rectángulo
+
 
 🚧 TODO 🚧  
 (DEBUG)  
 
 
-
+Por defecto la fista se ve dentro de un cuadrado punteado, con su nombre y con los vértices como **puntos gordos**. Es en este modo donde podremos añadir sus dimensiones. Si pinchamos en el 
 
 
 ### Ejercicio EX-001
