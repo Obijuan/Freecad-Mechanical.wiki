@@ -189,6 +189,22 @@ Hacemos zoom para ampliar el rectángulo
 
 #### Paso 8: Acotar la pieza
 
+Es el momento de poner las **cotas** a la pieza. Pinchamos en el icono **Insertar medida**
+
+![](https://github.com/Obijuan/Freecad-Mechanical/blob/main/wiki/Ejemplo-2D-01-24-techdraw-dimensions.png)  
+
+Seleccionamos el **segmento inferior** y colocamos su medida
+
+![](https://github.com/Obijuan/Freecad-Mechanical/blob/main/wiki/Ejemplo-2D-01-25-techdraw-dimensions.png)  
+
+Hacemos lo mismo con el segmento derecho del rectángulo
+
+![](https://github.com/Obijuan/Freecad-Mechanical/blob/main/wiki/Ejemplo-2D-01-26-techdraw-dimensions.png)  
+
+En esta **animación** se muestra el proceso completo de acotado
+
+
+
 🚧 TODO 🚧  
 (DEBUG)  
 
