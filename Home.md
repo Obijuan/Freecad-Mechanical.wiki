@@ -405,17 +405,10 @@ En los siguientes dibujos ya no sólo hay **líneas verticales** y **horizontale
 
 ## Ejercicio EX-006
 
-
-
 * **Plano en PDF**: [Ex-2D-006.pdf](https://github.com/Obijuan/Freecad-Mechanical/blob/main/2D/PDF/Ex-2D-006.pdf?raw=true)  
-* **Solución**: []()  
+* **Solución**: [Ex-2D-006.FCStd](https://github.com/Obijuan/Freecad-Mechanical/raw/refs/heads/main/2D/Ex-2D-006.FCStd)  
 
 ![](https://github.com/Obijuan/Freecad-Mechanical/blob/main/2D/SVG/Ex-2D-006.svg)  
-
-
-
-🚧 TODO 🚧  
-(DEBUG)  
 
 # Créditos
 
