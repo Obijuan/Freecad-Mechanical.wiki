@@ -278,6 +278,12 @@ Para este tipo de planos resulta muy cómo **activar la rejilla** (grid). Por de
 
 #### Boceto: Dibujando el perímetro
 
+Lo siguiente es dibujar el **perímetro** de la figura, de una forma **aproximada**, y sin añadir dimensiones. Primero pinchamos en el icono de **crear multilínea**
+
+![](https://github.com/Obijuan/Freecad-Mechanical/blob/main/wiki/Ejemplo-2D-02-02-sketch-multilinea.png)  
+
+
+
 
 🚧 TODO 🚧  
 (DEBUG)  
