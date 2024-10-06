@@ -218,6 +218,11 @@ En esta **animación** vemos el proceso
 
 ![](https://github.com/Obijuan/Freecad-Mechanical/blob/main/wiki/Ejemplo-2D-01-29-techdraw-dimensions.gif)  
 
+#### Paso 10: Exportar el plano a SVG
+
+Como último paso vamos a **exportar** el plano a **formato SVG**, para publicarlo en esta wiki. Pinchamos en el icono **Exportar página como SVG**
+
+
 
 🚧 TODO 🚧  
 (DEBUG)  
