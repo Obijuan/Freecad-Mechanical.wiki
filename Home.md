@@ -350,14 +350,11 @@ Normalmente las cotas que se ponen son las que permitan definir de la mejor form
 
 Todas las cotas se colocan como ya sabemos, seleccionando los segmentos, o los puntos extremos, y pinchando en el icono de **Añádir medidas**
 
-🚧 TODO 🚧  
-(DEBUG)  
-
-
-
-
 
 ### Ejercicio EX-001
+
+🚧 TODO 🚧  
+(DEBUG)  
 
 ![](https://github.com/Obijuan/Freecad-Mechanical/blob/main/2D/SVG/Ex-2D-001.svg)  
 
