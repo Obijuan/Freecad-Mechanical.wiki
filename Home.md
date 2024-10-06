@@ -323,6 +323,31 @@ Lo que tenemos ahora es un **sólido rígido**. La figura la podemos mover a cua
 
 #### Boceto: Fijando la posición final
 
+Para **fijar la posición final del boceto** basta con establecer **la posición** de un punto de la pieza. La forma más sencilla es hacelo coincidente con el origen. Pinchamos en el origen, pinchamos en el punto selecciona y añadimos la **restricción de coincidencia**
+
+![](https://github.com/Obijuan/Freecad-Mechanical/blob/main/wiki/Ejemplo-2D-02-09-sketch-final.png)  
+
+El boceto quedará **totalmente restringido**. El punto seleccionado ahora estará en **el origen**, y el boceto cambiará al color **verde**
+
+![](https://github.com/Obijuan/Freecad-Mechanical/blob/main/wiki/Ejemplo-2D-02-10-sketch-final.png)  
+
+Esto se puede hacer de otras formas, que sólo enumeraré aquí:
+
+* **Establecer** la distancia horizontal y vertical de un punto con respecto al origen, poniendo **restricciones de distancia** horizontal y vertical
+* **Fijando la posición** con el icono del **candado**. Lo que hace es lo mismo que la anterior, pero con un sólo click
+* Estableciendo una **coincidencia** entre el punto y el **eje x**. Y otra entre el punto y el **eje y**
+
+Elige la que más te guste 
+
+#### Creando el plano y añadiendo las cotas
+
+Crea el plano como ya sabemos, y añade la vista superior (que también sabemos hacer). Ahora pon las cotas. A diferencia de la creación de los **bocetos**, ahora **NO HAY GRADOS DE LIBERTAD**. Es decir, que podemos poner todas las medidas que queramos, aunque sean redundantes, o poner menos de las necesarias
+
+Normalmente las cotas que se ponen son las que permitan definir de la mejor forma **cómo fabricar la pieza**. Y muchas veces resulta útil poner **cotas redundantes**, para evitar hacer cálculos
+
+![](https://github.com/Obijuan/Freecad-Mechanical/blob/main/wiki/Ejemplo-2D-02-11-planos.png)  
+
+Todas las cotas se colocan como ya sabemos, seleccionando los segmentos, o los puntos extremos, y pinchando en el icono de **Añádir medidas**
 
 🚧 TODO 🚧  
 (DEBUG)  
