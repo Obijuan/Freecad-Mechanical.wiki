@@ -436,10 +436,7 @@ Hay otras formas de hacer lo mismo, que se resumen aquí:
 
 * Esta opción es similar, pero al revés. Primero se pincha en el icono de **insertar medidas**, y luego se seleccionan los dos catetos. En el proceso intermedio aparecen otras cotas, pero esperamos hasta tener ambos catetos seleccionados. Se muestra en esta **animación**
 
-
-
-🚧 TODO 🚧  
-(DEBUG)  
+![](https://github.com/Obijuan/Freecad-Mechanical/blob/main/wiki/Ejemplo-2D-03-06-angulo.gif)  
 
 ## Ejercicio EX-006
 
@@ -447,6 +444,9 @@ Hay otras formas de hacer lo mismo, que se resumen aquí:
 * **Solución**: [Ex-2D-006.FCStd](https://github.com/Obijuan/Freecad-Mechanical/raw/refs/heads/main/2D/Ex-2D-006.FCStd)  
 
 ![](https://github.com/Obijuan/Freecad-Mechanical/blob/main/2D/SVG/Ex-2D-006.svg)  
+
+🚧 TODO 🚧  
+(DEBUG)  
 
 # Créditos
 
