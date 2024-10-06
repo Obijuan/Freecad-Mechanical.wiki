@@ -478,10 +478,10 @@ Pinchamos en el **botón de OK** y se fija el ángulo. Vemos cómo ahora tiene u
 
 ## Ejercicio EX-008
 
-* **Plano en PDF**: [](?raw=true)  
-* **Solución**: []()  
+* **Plano en PDF**: [Ex-2D-008.pdf](https://github.com/Obijuan/Freecad-Mechanical/blob/main/2D/PDF/Ex-2D-008.pdf?raw=true)  
+* **Solución**: [Ex-2D-008.FCStd](https://github.com/Obijuan/Freecad-Mechanical/raw/refs/heads/main/2D/Ex-2D-008.FCStd)  
 
-![]()  
+![](https://github.com/Obijuan/Freecad-Mechanical/blob/main/2D/SVG/Ex-2D-008.svg)  
 
 🚧 TODO 🚧  
 (DEBUG)  
