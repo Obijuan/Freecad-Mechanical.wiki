@@ -293,6 +293,16 @@ El boceto tiene de momento **8 grados de libertad**. En esta **animación** se m
 
 #### Boceto: Segmentos alineados
 
+Antes de poner dimensiones, nos aseguramos que el perímetro tiene la forma correcta. En esta figura los dos segmentos inferiores de la parte superior de la T deben situarse **en la misma horizontal**. Es decir, deben **estar alineado**. Eso lo logramos añadiendo **una restricción de pertenencia** entre un punto de un segmento y el otro segmento
+
+Primero pinchamos en el punto de un segmento. Se pone verde. Luego pinchamos en el otro segmento, que también se pone verde. Y por último pinchamos en el icono de **Poner restricción de coincidencia**
+
+![](https://github.com/Obijuan/Freecad-Mechanical/blob/main/wiki/Ejemplo-2D-02-04-sketch-alinear.png)  
+
+Ambos segmentos quedan ahora **alineados**
+
+
+
 🚧 TODO 🚧  
 (DEBUG)  
 
