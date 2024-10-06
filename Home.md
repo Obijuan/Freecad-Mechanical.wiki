@@ -36,6 +36,7 @@
       * [Planos: Mostrando ángulos](#planos-mostrando-%C3%A1ngulos)  
     * [Ejercicio Ex-006](#ejercicio-ex-006)   
       * [Boceto: Restricciones angulares](#boceto-restricciones-angulares)  
+    * [Ejercicio Ex-007](#ejercicio-ex-007)  
 
 # Introducción
 
