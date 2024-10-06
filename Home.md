@@ -434,6 +434,10 @@ Hay otras formas de hacer lo mismo, que se resumen aquí:
 
 ![](https://github.com/Obijuan/Freecad-Mechanical/blob/main/wiki/Ejemplo-2D-03-05-angulo.gif)  
 
+* Esta opción es similar, pero al revés. Primero se pincha en el icono de **insertar medidas**, y luego se seleccionan los dos catetos. En el proceso intermedio aparecen otras cotas, pero esperamos hasta tener ambos catetos seleccionados. Se muestra en esta **animación**
+
+
+
 🚧 TODO 🚧  
 (DEBUG)  
 
