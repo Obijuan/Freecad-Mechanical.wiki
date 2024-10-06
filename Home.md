@@ -284,7 +284,7 @@ Lo siguiente es dibujar el **perímetro** de la figura, de una forma **aproximad
 
 Y ahora dibujamos el contorno aproximado. Lo importante es que se aprecie la forma de "T"
 
-
+![](https://github.com/Obijuan/Freecad-Mechanical/blob/main/wiki/Ejemplo-2D-02-03-sketch-perimetro.png)  
 
 
 🚧 TODO 🚧  
