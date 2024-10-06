@@ -451,6 +451,12 @@ En el siguiente apartado se dan algunas pistas necesarias para completar el ejer
 
 ### Boceto: Restricciones angulares
 
+Añadir **restricciones angulares** a los bocetos es muy sencillo. Igual que ocurría al hacer los planos, hay varias formas de crearlas. Veremos una de ella. Primero seleccionamos los dos segmentos implicados en la restricción angular. Se ponen de **color verde**. Luego pulsamos en el icono de **añadir restrición de dimensión**
+
+![](https://github.com/Obijuan/Freecad-Mechanical/blob/main/wiki/Ex-2D-006-01-angulo.png)  
+
+Al hacerlo 
+
 🚧 TODO 🚧  
 (DEBUG)  
 
