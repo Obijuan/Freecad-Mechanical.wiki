@@ -18,6 +18,7 @@
       * [Paso 8: Acotar la pieza](#paso-8-acotar-la-pieza)  
       * [Paso 9: Visualizar el plano final](#paso-9-visualizar-el-plano-final)  
       * [Paso 10: Exportar el plano a SVG](#paso-10-exportar-el-plano-a-svg)  
+      * [Plano final](#plano-final)  
     * [Ejercicio EX-001](#ejercicio-ex-001)  
     * [Ejercicio Ex-002](#ejercicio-ex-002)  
     * [Ejercicio Ex-003](#ejercicio-ex-003)  
