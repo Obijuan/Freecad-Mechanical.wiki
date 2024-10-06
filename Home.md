@@ -47,7 +47,15 @@ Según la pieza, también nos interesa utilizar la restricción de **coincidenci
 
 ### Ejemplo 1: Rectángulo
 
-Comenzamos por el ejemplo más sencillo posible: un **rectángulo** de **9 x 4** (Milímetros). Lo creamos en un *sketch* en el **plano xy**. A continuación se detallan todos **los pasos a seguir**
+Comenzamos por el ejemplo más sencillo posible: un **rectángulo** de **9 x 4** (Milímetros). Lo iremos construyendo poco a poco, para aprender. Este será el **resultado final**
+
+([Ejemplo-2D-01.pdf](https://github.com/Obijuan/Freecad-Mechanical/blob/main/2D/PDF/Ejemplo-2D-01.pdf?raw=true))  
+![](https://github.com/Obijuan/Freecad-Mechanical/blob/main/2D/SVG/Ejemplo-2D-01.svg)   
+
+
+
+
+Lo creamos en un *sketch* en el **plano xy**. A continuación se detallan todos **los pasos a seguir**
 
 #### Paso 1: Boceto en blanco sobre plano xy
 
