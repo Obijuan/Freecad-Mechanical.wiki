@@ -353,10 +353,15 @@ Todas las cotas se colocan como ya sabemos, seleccionando los segmentos, o los p
 
 ### Ejercicio EX-001
 
-🚧 TODO 🚧  
-(DEBUG)  
+Práctica con los ejercicios. Créalos en FreeCAD y obtén unos planos como los dados
+
+* **Plano en PDF**: [Ex-2D-001.pdf](https://github.com/Obijuan/Freecad-Mechanical/blob/main/2D/PDF/Ex-2D-001.pdf?raw=true)  
+* **Solución**: [Ex-2D-001.FCStd](https://github.com/Obijuan/Freecad-Mechanical/raw/refs/heads/main/2D/Ex-2D-001.FCStd)  
 
 ![](https://github.com/Obijuan/Freecad-Mechanical/blob/main/2D/SVG/Ex-2D-001.svg)  
+
+🚧 TODO 🚧  
+(DEBUG)  
 
 ### Ejercicio EX-002
 
