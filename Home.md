@@ -445,6 +445,10 @@ Hay otras formas de hacer lo mismo, que se resumen aquí:
 
 ![](https://github.com/Obijuan/Freecad-Mechanical/blob/main/2D/SVG/Ex-2D-006.svg)  
 
+En el siguiente apartado se dan algunas pistas necesarias para completar el ejercicio
+
+### Boceto: Restricciones angulares
+
 🚧 TODO 🚧  
 (DEBUG)  
 
