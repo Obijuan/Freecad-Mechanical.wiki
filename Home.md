@@ -223,6 +223,11 @@ En esta **animación** vemos el proceso
 
 Como último paso vamos a **exportar** el plano a **formato SVG**, para publicarlo en esta wiki. Pinchamos en el icono **Exportar página como SVG**
 
+![](https://github.com/Obijuan/Freecad-Mechanical/blob/main/wiki/Ejemplo-2D-01-30-techdraw-svg.png)  
+
+Navegamos hacia el **directorio** donde exportar el SVG, escribimos el **nombre** y pinchamos en **save**
+
+![](https://github.com/Obijuan/Freecad-Mechanical/blob/main/wiki/Ejemplo-2D-01-31-techdraw-svg.png)  
 
 
 🚧 TODO 🚧  
