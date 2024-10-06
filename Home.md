@@ -365,6 +365,9 @@ Práctica con los ejercicios. Créalos en FreeCAD y obtén unos planos como los 
 
 ### Ejercicio EX-002
 
+* **Plano en PDF**: [](?raw=true)  
+* **Solución**: []()  
+
 ![](https://github.com/Obijuan/Freecad-Mechanical/blob/main/2D/SVG/Ex-2D-002.svg)  
 
 ### Ejercicio EX-003
