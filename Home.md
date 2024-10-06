@@ -455,7 +455,15 @@ Añadir **restricciones angulares** a los bocetos es muy sencillo. Igual que ocu
 
 ![](https://github.com/Obijuan/Freecad-Mechanical/blob/main/wiki/Ex-2D-006-01-angulo.png)  
 
-Al hacerlo 
+Al hacerlo aparece la restricción angular, con el ángulo actual (que no tiene por qué ser el correcto). La colocamos con el ratón
+
+![](https://github.com/Obijuan/Freecad-Mechanical/blob/main/wiki/Ex-2D-006-02-angulo.png)  
+
+Al dar al **botón izquierdo** del ratón aparece una ventana para introducir el **ángulo**. Ponemos el valor correcto. En este caso es de 135º
+
+![](https://github.com/Obijuan/Freecad-Mechanical/blob/main/wiki/Ex-2D-006-03-angulo.png)  
+
+
 
 🚧 TODO 🚧  
 (DEBUG)  
