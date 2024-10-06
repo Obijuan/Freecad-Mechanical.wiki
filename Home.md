@@ -307,6 +307,8 @@ En esta **animación** vemos que efectivamente es así: ambos segmentos están a
 
 ![](https://github.com/Obijuan/Freecad-Mechanical/blob/main/wiki/Ejemplo-2D-02-06-sketch-alinear.gif)  
 
+#### Boceto: Añadiendo dimensiones
+
 🚧 TODO 🚧  
 (DEBUG)  
 
