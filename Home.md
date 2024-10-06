@@ -365,7 +365,7 @@ Todas las cotas se colocan como ya sabemos, seleccionando los segmentos, o los p
 
 ### Ejercicio EX-001
 
-Práctica con los ejercicios. Créalos en FreeCAD y obtén unos planos como los dados
+Practica con los ejercicios. Créalos en FreeCAD y obtén unos planos como los dados
 
 * **Plano en PDF**: [Ex-2D-001.pdf](https://github.com/Obijuan/Freecad-Mechanical/blob/main/2D/PDF/Ex-2D-001.pdf?raw=true)  
 * **Solución**: [Ex-2D-001.FCStd](https://github.com/Obijuan/Freecad-Mechanical/raw/refs/heads/main/2D/Ex-2D-001.FCStd)  
@@ -443,7 +443,7 @@ Hay otras formas de hacer lo mismo, que se resumen aquí:
 
 ![](https://github.com/Obijuan/Freecad-Mechanical/blob/main/wiki/Ejemplo-2D-03-06-angulo.gif)  
 
-## Ejercicio EX-006
+### Ejercicio EX-006
 
 * **Plano en PDF**: [Ex-2D-006.pdf](https://github.com/Obijuan/Freecad-Mechanical/blob/main/2D/PDF/Ex-2D-006.pdf?raw=true)  
 * **Solución**: [Ex-2D-006.FCStd](https://github.com/Obijuan/Freecad-Mechanical/raw/refs/heads/main/2D/Ex-2D-006.FCStd)  
@@ -452,7 +452,7 @@ Hay otras formas de hacer lo mismo, que se resumen aquí:
 
 En el siguiente apartado se dan algunas pistas necesarias para completar el ejercicio
 
-### Boceto: Restricciones angulares
+#### Boceto: Restricciones angulares
 
 Añadir **restricciones angulares** a los bocetos es muy sencillo. Igual que ocurría al hacer los planos, hay varias formas de crearlas. Veremos una de ella. Primero seleccionamos los dos segmentos implicados en la restricción angular. Se ponen de **color verde**. Luego pulsamos en el icono de **añadir restrición de dimensión**
 
@@ -470,28 +470,32 @@ Pinchamos en el **botón de OK** y se fija el ángulo. Vemos cómo ahora tiene u
 
 ![](https://github.com/Obijuan/Freecad-Mechanical/blob/main/wiki/Ex-2D-006-04-angulo.png)  
 
-## Ejercicio EX-007
+### Ejercicio EX-007
 
 * **Plano en PDF**: [Ex-2D-007.pdf](https://github.com/Obijuan/Freecad-Mechanical/blob/main/2D/PDF/Ex-2D-007.pdf?raw=true)  
 * **Solución**: [Ex-2D-007.FCStd](https://github.com/Obijuan/Freecad-Mechanical/raw/refs/heads/main/2D/Ex-2D-007.FCStd)  
 
 ![](https://github.com/Obijuan/Freecad-Mechanical/blob/main/2D/SVG/Ex-2D-007.svg)  
 
-## Ejercicio EX-008
+### Ejercicio EX-008
 
 * **Plano en PDF**: [Ex-2D-008.pdf](https://github.com/Obijuan/Freecad-Mechanical/blob/main/2D/PDF/Ex-2D-008.pdf?raw=true)  
 * **Solución**: [Ex-2D-008.FCStd](https://github.com/Obijuan/Freecad-Mechanical/raw/refs/heads/main/2D/Ex-2D-008.FCStd)  
 
 ![](https://github.com/Obijuan/Freecad-Mechanical/blob/main/2D/SVG/Ex-2D-008.svg)  
 
-## Ejercicio EX-009
+### Ejercicio EX-009
 
 * **Plano en PDF**: [Ex-2D-009.pdf](https://github.com/Obijuan/Freecad-Mechanical/blob/main/2D/PDF/Ex-2D-009.pdf?raw=true)  
 * **Solución**: [Ex-2D-009.FCStd](https://github.com/Obijuan/Freecad-Mechanical/raw/refs/heads/main/2D/Ex-2D-009.FCStd)  
 
 ![](https://github.com/Obijuan/Freecad-Mechanical/blob/main/2D/SVG/Ex-2D-009.svg)  
 
-## Ejercicio EX-xxx
+## Dibujos con vaciados circulares
+
+En estas figuras hay **taladros circulares** en el interior de la mayoría de las piezas
+
+### Ejercicio EX-010
 
 🚧 TODO 🚧  
 (DEBUG)  
@@ -500,6 +504,18 @@ Pinchamos en el **botón de OK** y se fija el ángulo. Vemos cómo ahora tiene u
 * **Solución**: []()  
 
 ![]()  
+
+### Ejercicio EX-xxx
+
+🚧 TODO 🚧  
+(DEBUG)  
+
+* **Plano en PDF**: [](?raw=true)  
+* **Solución**: []()  
+
+![]()
+
+
 
 # Créditos
 
