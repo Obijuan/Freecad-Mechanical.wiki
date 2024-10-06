@@ -236,6 +236,14 @@ A veces en el plano final exportado a SVG algunos textos se desplazan ligerament
 
 #### Plano final
 
+Este es el plano final en SVG:
+
+![](https://github.com/Obijuan/Freecad-Mechanical/blob/main/2D/SVG/Ejemplo-2D-01.svg)  
+
+Desde inkscape también se puede exportar a **PDF**
+
+* **Plano final en PDF**: [Ejemplo-2D-01.pdf](https://github.com/Obijuan/Freecad-Mechanical/blob/main/2D/PDF/Ejemplo-2D-01.pdf)  
+
 🚧 TODO 🚧  
 (DEBUG)  
 
