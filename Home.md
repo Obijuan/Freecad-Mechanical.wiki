@@ -261,9 +261,10 @@ Desde inkscape también se puede exportar a **PDF**
 
 ### Ejemplo 2: Sección en T
 
-Este es el **resultado final** del ejemplo 2. Una sección con forma de T
+Este es el **resultado final** del ejemplo 2. Una sección con forma de T (no simétrica)
 
-(Planos)  
+([Ejemplo-2D-02.pdf](https://github.com/Obijuan/Freecad-Mechanical/blob/main/2D/PDF/Ejemplo-2D-02.pdf?raw=true))
+![](https://github.com/Obijuan/Freecad-Mechanical/blob/main/2D/SVG/Ejemplo-2D-02.svg)  
 
 En este ejemplo sólo haremos hincapié en **los aspectos nuevos** con respecto al ejemplo 1. Todo lo demás se hará de manera similar
 
