@@ -47,7 +47,7 @@ Según la pieza, también nos interesa utilizar la restricción de **coincidenci
 
 ### Ejemplo 1: Rectángulo
 
-Comenzamos por el ejemplo más sencillo posible: un **rectángulo** de **9 x 4**. Lo creamos en un *sketch* en el **plano xy**. 
+Comenzamos por el ejemplo más sencillo posible: un **rectángulo** de **9 x 4** (Milímetros). Lo creamos en un *sketch* en el **plano xy**. 
 
 #### Paso 1: Boceto en blanco sobre plano xy
 
