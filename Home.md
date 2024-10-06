@@ -16,6 +16,7 @@
       * [Paso 6: Cambiar la escala de la página](#paso-6-cambiar-la-escala-de-la-p%C3%A1gina)  
       * [Paso 7: Mover la vista](#paso-7-mover-la-vista)  
       * [Paso 8: Acotar la pieza](#paso-8-acotar-la-pieza)  
+      * [Paso 9: Visualizar el plano final](#paso-9-visualizar-el-plano-final)  
     * [Ejercicio EX-001](#ejercicio-ex-001)  
     * [Ejercicio Ex-002](#ejercicio-ex-002)  
     * [Ejercicio Ex-003](#ejercicio-ex-003)  
