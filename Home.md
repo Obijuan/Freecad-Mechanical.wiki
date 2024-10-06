@@ -391,13 +391,16 @@ Práctica con los ejercicios. Créalos en FreeCAD y obtén unos planos como los 
 
 ## Dibujos con líneas en diferentes orientaciones
 
-En los siguientes dibujos ya no sólo hay líneas verticales y horizontales. También las hay con **otras orientaciones**  
+En los siguientes dibujos ya no sólo hay **líneas verticales** y **horizontales**. También las hay con **otras orientaciones**  
 
-
-## Ejercicio EX-006
+### Ejemplo 3: Triángulo
 
 🚧 TODO 🚧  
 (DEBUG)  
+
+## Ejercicio EX-006
+
+
 
 * **Plano en PDF**: [Ex-2D-006.pdf](https://github.com/Obijuan/Freecad-Mechanical/blob/main/2D/PDF/Ex-2D-006.pdf?raw=true)  
 * **Solución**: []()  
