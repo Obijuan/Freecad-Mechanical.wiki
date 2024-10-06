@@ -65,8 +65,7 @@ Se abre un **boceto** nuevo y se activa el banco de trabajo **sketcher**
 
 #### Paso 2: Dibujar el rectángulo
 
-Pulsamos en el icono para dibujar un **rectángulo**. Después pinchamos en el **origen** para situar ahí el
-extremo inferior izquierdo del rectángulo. A continuación metemos la dimensión horizontal: 9 y le damos
+En nuestro nuevo boceto en blanco vamos a crear el **rectángulo**. Pulsamos en el icono para dibujar un **rectángulo**. Después pinchamos en el **origen** para situar ahí el extremo inferior izquierdo del rectángulo. A continuación metemos la dimensión horizontal: 9 y le damos
 al **tab**. Ahora metemos la dimensión vertical: 4 y damos al **enter**
 
 Se nos dibuja el rectángulo
