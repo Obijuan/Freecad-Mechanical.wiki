@@ -39,6 +39,7 @@
     * [Ejercicio Ex-007](#ejercicio-ex-007)  
     * [Ejercicio Ex-008](#ejercicio-ex-008)  
     * [Ejercicio Ex-009](#ejercicio-ex-009)  
+    * [Ejercicio Ex-010](#ejercicio-ex-010)  
 
 # Introducción
 
