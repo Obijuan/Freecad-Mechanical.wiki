@@ -398,7 +398,7 @@ Práctica con los ejercicios. Créalos en FreeCAD y obtén unos planos como los 
 
 En los siguientes dibujos ya no sólo hay **líneas verticales** y **horizontales**. También las hay con **otras orientaciones**  
 
-### Ejemplo 3: Triángulo
+### Ejemplo 3: Triángulo rectángulo pitagórico
 
 Este es el **resultado final** del ejemplo 3. Un triángulo rectángulo (pitagórico)  
 
@@ -407,7 +407,9 @@ Este es el **resultado final** del ejemplo 3. Un triángulo rectángulo (pitagó
 
 ![](https://github.com/Obijuan/Freecad-Mechanical/blob/main/2D/SVG/Ejemplo-2D-03.svg)   
 
-En los siguientes apartados nos centraremos en los **aspectos nuevos** para implementar planos con líneas en diferentes orientaciones
+Como es un **triángulo rectángulo** el boceto lo podemos crear con lo que ya conocemos: aplicando restricciones de horizontalidad y verticalidad a los catetos, y fijando sus dimensiones
+
+#### Planos: Mostrando ángulos
 
 🚧 TODO 🚧  
 (DEBUG)  
