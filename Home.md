@@ -412,6 +412,10 @@ Como es un **triángulo rectángulo** el boceto lo podemos crear con lo que ya c
 
 #### Planos: Mostrando ángulos
 
+Para colocar **cotas angulares** entre dos segmentos del plano tenemos varias opciones. **Primera opción**: seleccionar uno de los catetos. Seleccionar el segundo cateto (pulsando *ctr* al hacer click con el ratón). Desplegar la opción de **añadir cotas** y seleccionar la opción **Añadir cota angular**
+
+![](https://github.com/Obijuan/Freecad-Mechanical/blob/main/wiki/Ejemplo-2D-03-01-angulo.png)  
+
 🚧 TODO 🚧  
 (DEBUG)  
 
