@@ -416,6 +416,14 @@ Para colocar **cotas angulares** entre dos segmentos del plano tenemos varias op
 
 ![](https://github.com/Obijuan/Freecad-Mechanical/blob/main/wiki/Ejemplo-2D-03-01-angulo.png)  
 
+Nos aparece la cota angular en **color verde**
+
+![](https://github.com/Obijuan/Freecad-Mechanical/blob/main/wiki/Ejemplo-2D-03-02-angulo.png)  
+
+**Arrastramos la cota** con el ratón para colocarla en la posición que queramos
+
+![](https://github.com/Obijuan/Freecad-Mechanical/blob/main/wiki/Ejemplo-2D-03-03-angulo.png)   
+
 🚧 TODO 🚧  
 (DEBUG)  
 
