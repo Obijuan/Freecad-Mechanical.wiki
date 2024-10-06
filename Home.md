@@ -367,22 +367,28 @@ Práctica con los ejercicios. Créalos en FreeCAD y obtén unos planos como los 
 
 ![](https://github.com/Obijuan/Freecad-Mechanical/blob/main/2D/SVG/Ex-2D-002.svg)  
 
+### Ejercicio EX-003
+
 🚧 TODO 🚧  
 (DEBUG)  
 
-### Ejercicio EX-003
+* **Plano en PDF**: [Ex-2D-003.pdf](https://github.com/Obijuan/Freecad-Mechanical/blob/main/2D/PDF/Ex-2D-003.pdf?raw=true)  
+* **Solución**: []()  
 
 ![](https://github.com/Obijuan/Freecad-Mechanical/blob/main/2D/SVG/Ex-2D-003.svg)  
 
 ### Ejercicio EX-004
 
+* **Plano en PDF**: [Ex-2D-004.pdf](https://github.com/Obijuan/Freecad-Mechanical/blob/main/2D/PDF/Ex-2D-004.pdf?raw=true)  
+* **Solución**: []()  
+
 ![](https://github.com/Obijuan/Freecad-Mechanical/blob/main/2D/SVG/Ex-2D-004.svg)  
 
 ### Ejercicio EX-005
 
+* **Plano en PDF**: [Ex-2D-005.pdf](https://github.com/Obijuan/Freecad-Mechanical/blob/main/2D/PDF/Ex-2D-005.pdf?raw=true)  
+* **Solución**: []()  
 ![](https://github.com/Obijuan/Freecad-Mechanical/blob/main/2D/SVG/Ex-2D-005.svg)  
-
-## TODO
 
 ## Ejercicio EX-006
 
