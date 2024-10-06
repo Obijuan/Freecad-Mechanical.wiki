@@ -467,6 +467,8 @@ Pinchamos en el **botón de OK** y se fija el ángulo. Vemos cómo ahora tiene u
 
 ![](https://github.com/Obijuan/Freecad-Mechanical/blob/main/wiki/Ex-2D-006-04-angulo.png)  
 
+## Ejercicio EX-007
+
 🚧 TODO 🚧  
 (DEBUG)  
 
