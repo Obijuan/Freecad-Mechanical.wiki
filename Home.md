@@ -25,6 +25,7 @@
       * [Boceto: Segmentos alineados](#boceto-segmentos-alineados)  
       * [Boceto: Añadiendo dimensiones](#boceto-a%C3%B1adiendo-dimensiones)  
       * [Boceto: Fijando la posición final](#boceto-fijando-la-posici%C3%B3n-final)  
+      * [Creando el plano y añadiendo las cotas](#creando-el-plano-y-a%C3%B1adiendo-las-cotas)  
     * [Ejercicio EX-001](#ejercicio-ex-001)  
     * [Ejercicio Ex-002](#ejercicio-ex-002)  
     * [Ejercicio Ex-003](#ejercicio-ex-003)  
