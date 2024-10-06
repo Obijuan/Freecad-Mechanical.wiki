@@ -400,6 +400,15 @@ En los siguientes dibujos ya no sólo hay **líneas verticales** y **horizontale
 
 ### Ejemplo 3: Triángulo
 
+Este es el **resultado final** del ejemplo 3. Un triángulo rectángulo (pitagórico)  
+
+* **Plano en PDF**: [Ejemplo-2D-03.pdf](https://github.com/Obijuan/Freecad-Mechanical/blob/main/2D/PDF/Ejemplo-2D-03.pdf?raw=true)  
+* **FreeCAD**: [Ejemplo-2D-03.FCStd](https://github.com/Obijuan/Freecad-Mechanical/raw/refs/heads/main/2D/Ejemplo-2D-03.FCStd)   
+
+![](https://github.com/Obijuan/Freecad-Mechanical/blob/main/2D/SVG/Ejemplo-2D-03.svg)   
+
+En los siguientes apartados nos centraremos en los **aspectos nuevos** para implementar planos con líneas en diferentes orientaciones
+
 🚧 TODO 🚧  
 (DEBUG)  
 
