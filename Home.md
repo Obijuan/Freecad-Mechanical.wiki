@@ -389,6 +389,8 @@ Práctica con los ejercicios. Créalos en FreeCAD y obtén unos planos como los 
 
 ![](https://github.com/Obijuan/Freecad-Mechanical/blob/main/2D/SVG/Ex-2D-005.svg)  
 
+## Dibujos con líneas en diferentes orientaciones
+
 🚧 TODO 🚧  
 (DEBUG)  
 
