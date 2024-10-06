@@ -230,6 +230,10 @@ Navegamos hacia el **directorio** donde exportar el SVG, escribimos el **nombre*
 
 ![](https://github.com/Obijuan/Freecad-Mechanical/blob/main/wiki/Ejemplo-2D-01-31-techdraw-svg.png)  
 
+A veces en el plano final exportado a SVG algunos textos se desplazan ligeramente con respecto a su posición original. Si nos ocurre esto, siempre podemos editarlo con el Inkscape para corregirlo
+
+![](https://github.com/Obijuan/Freecad-Mechanical/blob/main/wiki/Ejemplo-2D-01-32-techdraw-svg.png)  
+
 #### Plano final
 
 🚧 TODO 🚧  
