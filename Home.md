@@ -51,7 +51,7 @@ Comenzamos por el ejemplo más sencillo posible: un **rectángulo** de **9 x 4**
 
 #### Paso 1: Boceto en blanco sobre plano xy
 
-Partimos del banco de trabajo **Part** y pinchamos en el icono de **crear sketch**
+El primer paso es crear un **boceto en blanco**, donde **definir** nuestro **rectángulo**. Partimos del banco de trabajo **Part** y pinchamos en el icono de **crear sketch**
 
 ![](https://github.com/Obijuan/Freecad-Mechanical/blob/main/wiki/Ejemplo-2D-01-1-part.png)  
 
