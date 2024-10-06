@@ -31,7 +31,7 @@
     * [Ejercicio Ex-003](#ejercicio-ex-003)  
     * [Ejercicio Ex-004](#ejercicio-ex-004)  
     * [Ejercicio Ex-005](#ejercicio-ex-005)  
-  * [Ejercicio Ex-005](#ejercicio-ex-005)  
+  * [Dibujos con líneas en diferentes orientaciones](#dibujos-con-l%C3%ADneas-en-diferentes-orientaciones)  
 
 # Introducción
 
