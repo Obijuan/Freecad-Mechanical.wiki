@@ -342,7 +342,7 @@ Elige la que más te guste
 
 #### Creando el plano y añadiendo las cotas
 
-Crea el plano como ya sabemos, y añade la vista superior (que también sabemos hacer). Ahora pon las cotas. A diferencia de la creación de los **bocetos**, ahora **NO HAY GRADOS DE LIBERTAD**. Es decir, que podemos poner todas las medidas que queramos, aunque sean redundantes, o poner menos de las necesarias
+Creamos el plano como ya sabemos, y añade la vista superior (que también sabemos hacer). Ahora pon las cotas. A diferencia de la creación de los **bocetos**, ahora **NO HAY GRADOS DE LIBERTAD**. Es decir, que podemos poner todas las medidas que queramos, aunque sean redundantes, o poner menos de las necesarias
 
 Normalmente las cotas que se ponen son las que permitan definir de la mejor forma **cómo fabricar la pieza**. Y muchas veces resulta útil poner **cotas redundantes**, para evitar hacer cálculos
 
