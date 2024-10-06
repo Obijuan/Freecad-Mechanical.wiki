@@ -286,6 +286,9 @@ Y ahora dibujamos el contorno aproximado. Lo importante es que se aprecie la for
 
 ![](https://github.com/Obijuan/Freecad-Mechanical/blob/main/wiki/Ejemplo-2D-02-03-sketch-perimetro.png)  
 
+El boceto tiene de momento **8 grados de libertad**. En esta **animación** se muestran visualmente los grados de libertad, moviendo los puntos y los segmentos
+
+(Dibujo)  
 
 🚧 TODO 🚧  
 (DEBUG)  
