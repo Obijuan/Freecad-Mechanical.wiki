@@ -282,6 +282,8 @@ Lo siguiente es dibujar el **perímetro** de la figura, de una forma **aproximad
 
 ![](https://github.com/Obijuan/Freecad-Mechanical/blob/main/wiki/Ejemplo-2D-02-02-sketch-multilinea.png)  
 
+Y ahora dibujamos el contorno aproximado. Lo importante es que se aprecie la forma de "T"
+
 
 
 
