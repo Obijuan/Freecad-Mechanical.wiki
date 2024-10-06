@@ -290,6 +290,8 @@ El boceto tiene de momento **8 grados de libertad**. En esta **animación** se m
 
 ![](https://github.com/Obijuan/Freecad-Mechanical/blob/main/wiki/Ejemplo-2D-02-04-sketch-dof.gif)  
 
+#### Boceto: Segmentos alineados
+
 🚧 TODO 🚧  
 (DEBUG)  
 
