@@ -52,10 +52,16 @@ Comenzamos por el ejemplo más sencillo posible: un **rectángulo** de **9 x 4**
 ([Ejemplo-2D-01.pdf](https://github.com/Obijuan/Freecad-Mechanical/blob/main/2D/PDF/Ejemplo-2D-01.pdf?raw=true))  
 ![](https://github.com/Obijuan/Freecad-Mechanical/blob/main/2D/SVG/Ejemplo-2D-01.svg)   
 
+Este es el **resumen** de los pasos, que luego se explicarán con más detalle:
 
+* Definimos el rectángulo en un boceto en el plano xy, usando **restricciones**
+* Este será el rectángulo que proyectaremos y que usaremos para obtener su **plano con las cotas**
+* Creamos una hoja de dibujo, a partir de una plantilla. En ella introducimos la vista superior
+* Configuramos la página con la escala correcto (para que salga con un tamaño adecuado)
+* Añadimos las cotas y obtenemos el plano final
+* Exportamos el plano a SVG
 
-
-Lo creamos en un *sketch* en el **plano xy**. A continuación se detallan todos **los pasos a seguir**
+A continuación se detallan todos **los pasos a seguir**. 
 
 #### Paso 1: Boceto en blanco sobre plano xy
 
