@@ -34,7 +34,8 @@
   * [Dibujos con líneas en diferentes orientaciones](#dibujos-con-l%C3%ADneas-en-diferentes-orientaciones)  
     * [Ejemplo 3: Triángulo rectángulo pitagórico](#ejemplo-3-tri%C3%A1ngulo-rect%C3%A1ngulo-pitag%C3%B3rico)   
       * [Planos: Mostrando ángulos](#planos-mostrando-%C3%A1ngulos)  
-    * [Ejercicio Ex-006](#ejercicio-ex-006)  
+    * [Ejercicio Ex-006](#ejercicio-ex-006)   
+      * [Boceto: Restricciones angulares](#boceto-restricciones-angulares)  
 
 # Introducción
 
