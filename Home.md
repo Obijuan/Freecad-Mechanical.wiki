@@ -268,6 +268,13 @@ Este es el **resultado final** del ejemplo 2. Una sección con forma de T (no si
 
 En este ejemplo sólo haremos hincapié en **los aspectos nuevos** con respecto al ejemplo 1. Todo lo demás se hará de manera similar
 
+#### Boceto: Activando el grid
+
+Para este tipo de planos resulta muy cómo **activar la rejilla** (grid). Por defecto esta rejilla tiene **cuadrados** de **1x1** (milímetros). Se activa pinchando en el botón de **toggle grid**  
+
+
+
+
 🚧 TODO 🚧  
 (DEBUG)  
 
