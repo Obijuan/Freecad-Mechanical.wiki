@@ -273,6 +273,8 @@ En este ejemplo sólo haremos hincapié en **los aspectos nuevos** con respecto 
 
 Para este tipo de planos resulta muy cómo **activar la rejilla** (grid). Por defecto esta rejilla tiene **cuadrados** de **1x1** (milímetros). Se activa pinchando en el botón de **toggle grid**  
 
+![](https://github.com/Obijuan/Freecad-Mechanical/blob/main/wiki/Ejemplo-2D-02-01-sketch-grid.png)  
+
 
 
 
