@@ -303,9 +303,9 @@ Ambos segmentos quedan ahora **alineados**
 
 ![](https://github.com/Obijuan/Freecad-Mechanical/blob/main/wiki/Ejemplo-2D-02-05-sketch-alinear.png)  
 
-En esta **animación** vemos que efectivamente es así:
+En esta **animación** vemos que efectivamente es así: ambos segmentos están alineados **siempre**
 
-(Animación)  
+![](https://github.com/Obijuan/Freecad-Mechanical/blob/main/wiki/Ejemplo-2D-02-06-sketch-alinear.gif)  
 
 🚧 TODO 🚧  
 (DEBUG)  
