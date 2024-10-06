@@ -312,7 +312,13 @@ En esta **animación** vemos que efectivamente es así: ambos segmentos están a
 
 La figura que tenemos hasta tiene todavía **7 Grados de Libertad** por lo que es "de chicle": Podemos mover sus puntos y segmentos, estirándolos y encogiéndolos, aunque su forma básica se mantiene
 
-Para **reducir** los grados de libertad introducimos **restricciones de medidas** horizontales y verticales. Si nos fijamos en el plano final, que es el que estamos recreando observamos que **Hay más medidas de lo necesario**. Es decir, que para definir esa figura lo podemos hacer con menos medidas. Elegimos las que queramos, y las vamos colocando hasta que la figura se pone en Verde oscuro
+Para **reducir** los grados de libertad introducimos **restricciones de medidas** horizontales y verticales. Si nos fijamos en el plano final, que es el que estamos recreando observamos que **Hay más medidas de lo necesario**. Es decir, que para definir esa figura lo podemos hacer con menos medidas. Elegimos las que queramos, y las vamos colocando hasta que sólo nos queden **2 grados de libertad**
+
+![](https://github.com/Obijuan/Freecad-Mechanical/blob/main/wiki/Ejemplo-2D-02-07-sketch-medidas.png)  
+
+Lo que tenemos ahora es un **sólido rígido**. La figura la podemos mover a cualquier parte del boceto, y ya **NO SE DEFORMA**. Se mantiene siempre con la misma forma. En esta **animación** lo vemos:
+
+(Animación)  
 
 
 
