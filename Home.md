@@ -424,6 +424,16 @@ Nos aparece la cota angular en **color verde**
 
 ![](https://github.com/Obijuan/Freecad-Mechanical/blob/main/wiki/Ejemplo-2D-03-03-angulo.png)   
 
+En esta **animación** se muestra el proceso completo:
+
+![](https://github.com/Obijuan/Freecad-Mechanical/blob/main/wiki/Ejemplo-2D-03-04-angulo.gif)  
+
+Hay otras formas de hacer lo mismo, que se resumen aquí:
+
+* La herramienta de crear cotas es "inteligente". Muchas veces puede determinar por ella misma qué tipo de cota se está intentando poner. Por ello no hay que decirlo explícitamente. En esta **animación** se muestra esta segunda forma: Se seleccionan los dos catetos y se pincha directamente en el icono de **insertar medidas**
+
+![](https://github.com/Obijuan/Freecad-Mechanical/blob/main/wiki/Ejemplo-2D-03-05-angulo.gif)  
+
 🚧 TODO 🚧  
 (DEBUG)  
 
