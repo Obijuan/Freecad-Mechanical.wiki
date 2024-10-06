@@ -21,6 +21,7 @@
       * [Plano final](#plano-final)  
     * [Ejemplo 2: Sección en T](#ejemplo-2-secci%C3%B3n-en-t)  
       * [Boceto: Activando el Grid](#boceto-activando-el-grid)  
+      * [Boceto: Dibujando el perímetro](#boceto-dibujando-el-per%C3%ADmetro)  
     * [Ejercicio EX-001](#ejercicio-ex-001)  
     * [Ejercicio Ex-002](#ejercicio-ex-002)  
     * [Ejercicio Ex-003](#ejercicio-ex-003)  
