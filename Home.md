@@ -491,10 +491,10 @@ Pinchamos en el **botón de OK** y se fija el ángulo. Vemos cómo ahora tiene u
 
 ![](https://github.com/Obijuan/Freecad-Mechanical/blob/main/2D/SVG/Ex-2D-009.svg)  
 
+## Ejercicio EX-xxx
+
 🚧 TODO 🚧  
 (DEBUG)  
-
-## Ejercicio EX-xxx
 
 * **Plano en PDF**: [](?raw=true)  
 * **Solución**: []()  
