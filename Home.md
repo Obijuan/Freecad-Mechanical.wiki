@@ -470,6 +470,11 @@ Pinchamos en el **botón de OK** y se fija el ángulo. Vemos cómo ahora tiene u
 
 ## Ejercicio EX-007
 
+* **Plano en PDF**: [Ex-2D-007.pdf](https://github.com/Obijuan/Freecad-Mechanical/blob/main/2D/PDF/Ex-2D-007.pdf?raw=true)  
+* **Solución**: [Ex-2D-007.FCStd](https://github.com/Obijuan/Freecad-Mechanical/raw/refs/heads/main/2D/Ex-2D-007.FCStd)  
+
+![](https://github.com/Obijuan/Freecad-Mechanical/blob/main/2D/SVG/Ex-2D-007.svg)  
+
 🚧 TODO 🚧  
 (DEBUG)  
 
