@@ -32,7 +32,7 @@
     * [Ejercicio Ex-004](#ejercicio-ex-004)  
     * [Ejercicio Ex-005](#ejercicio-ex-005)  
   * [Dibujos con líneas en diferentes orientaciones](#dibujos-con-l%C3%ADneas-en-diferentes-orientaciones)  
-    * [Ejemplo 3: Triángulo](#ejemplo-3-tri%C3%A1ngulo)   
+    * [Ejemplo 3: Triángulo rectángulo pitagórico](#ejemplo-3-tri%C3%A1ngulo-rect%C3%A1ngulo-pitag%C3%B3rico)   
 
 # Introducción
 
