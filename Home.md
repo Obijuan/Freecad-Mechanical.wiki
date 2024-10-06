@@ -407,7 +407,7 @@ Este es el **resultado final** del ejemplo 3. Un triángulo rectángulo (pitagó
 
 ![](https://github.com/Obijuan/Freecad-Mechanical/blob/main/2D/SVG/Ejemplo-2D-03.svg)   
 
-Como es un **triángulo rectángulo** el boceto lo podemos crear con lo que ya conocemos: aplicando restricciones de horizontalidad y verticalidad a los catetos, y fijando sus dimensiones
+Como es un **triángulo rectángulo** el boceto lo podemos crear con lo que ya conocemos: aplicando **restricciones** de **horizontalidad** y **verticalidad** a los catetos, y fijando sus **dimensiones**
 
 #### Planos: Mostrando ángulos
 
