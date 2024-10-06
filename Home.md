@@ -318,8 +318,9 @@ Para **reducir** los grados de libertad introducimos **restricciones de medidas*
 
 Lo que tenemos ahora es un **sólido rígido**. La figura la podemos mover a cualquier parte del boceto, y ya **NO SE DEFORMA**. Se mantiene siempre con la misma forma. En esta **animación** lo vemos:
 
-(Animación)  
+![](https://github.com/Obijuan/Freecad-Mechanical/blob/main/wiki/Ejemplo-2D-02-08-sketch-2-dof.gif)  
 
+#### Boceto: Fijando la posición final
 
 
 🚧 TODO 🚧  
