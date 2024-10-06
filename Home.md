@@ -275,7 +275,7 @@ Para este tipo de planos resulta muy cómo **activar la rejilla** (grid). Por de
 
 ![](https://github.com/Obijuan/Freecad-Mechanical/blob/main/wiki/Ejemplo-2D-02-01-sketch-grid.png)  
 
-
+#### Boceto: Dibujando el perímetro
 
 
 🚧 TODO 🚧  
