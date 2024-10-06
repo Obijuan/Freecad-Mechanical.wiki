@@ -80,7 +80,7 @@ Observamos que el boceto está de **color verde**. Esto significa que está **to
 
 #### Paso 3: Terminar el boceto
 
-Pinchamos en **close** para terminar
+Nuestro rectángulo está listo. Hay que cerrar el boceto para volver al banco de trabajo **Part**. Pinchamos en **close** para terminar
 
 ![](https://github.com/Obijuan/Freecad-Mechanical/blob/main/wiki/Ejemplo-2D-01-06-sketch.png)  
 
