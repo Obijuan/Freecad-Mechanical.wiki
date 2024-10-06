@@ -20,6 +20,7 @@
       * [Paso 10: Exportar el plano a SVG](#paso-10-exportar-el-plano-a-svg)  
       * [Plano final](#plano-final)  
     * [Ejemplo 2: Sección en T](#ejemplo-2-secci%C3%B3n-en-t)  
+      * [Boceto: Activando el Grid](#boceto-activando-el-grid)  
     * [Ejercicio EX-001](#ejercicio-ex-001)  
     * [Ejercicio Ex-002](#ejercicio-ex-002)  
     * [Ejercicio Ex-003](#ejercicio-ex-003)  
