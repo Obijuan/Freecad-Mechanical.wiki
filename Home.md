@@ -463,7 +463,9 @@ Al dar al **botón izquierdo** del ratón aparece una ventana para introducir el
 
 ![](https://github.com/Obijuan/Freecad-Mechanical/blob/main/wiki/Ex-2D-006-03-angulo.png)  
 
+Pinchamos en el **botón de OK** y se fija el ángulo. Vemos cómo ahora tiene un grado de libertad menos
 
+![](https://github.com/Obijuan/Freecad-Mechanical/blob/main/wiki/Ex-2D-006-04-angulo.png)  
 
 🚧 TODO 🚧  
 (DEBUG)  
