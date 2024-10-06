@@ -58,7 +58,9 @@ Según la pieza, también nos interesa utilizar la restricción de **coincidenci
 
 Comenzamos por el ejemplo más sencillo posible: un **rectángulo** de **9 x 4** (Milímetros). Lo iremos construyendo poco a poco, para aprender. Este será el **resultado final**
 
-([Ejemplo-2D-01.pdf](https://github.com/Obijuan/Freecad-Mechanical/blob/main/2D/PDF/Ejemplo-2D-01.pdf?raw=true))  
+* **Plano en PDF**: [Ejemplo-2D-01.pdf](https://github.com/Obijuan/Freecad-Mechanical/blob/main/2D/PDF/Ejemplo-2D-01.pdf?raw=true)  
+* **FreeCAD**: [Ejemplo-2D-01.FCStd](https://github.com/Obijuan/Freecad-Mechanical/raw/refs/heads/main/2D/Ejemplo-2D-01.FCStd)  
+
 ![](https://github.com/Obijuan/Freecad-Mechanical/blob/main/2D/SVG/Ejemplo-2D-01.svg)   
 
 Este es el **resumen** de los pasos, que luego se explicarán con más detalle:
