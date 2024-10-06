@@ -203,13 +203,26 @@ Hacemos lo mismo con el segmento derecho del rectángulo
 
 En esta **animación** se muestra el proceso completo de acotado
 
+![](https://github.com/Obijuan/Freecad-Mechanical/blob/main/wiki/Ejemplo-2D-01-27-techdraw-dimensions.gif)  
+
+#### Paso 9: Visualizar el plano final
+
+Por defecto la pieza se ve dentro de un **marco punteado**, con su nombre y con los vértices como **puntos gordos**. Es en este modo donde podremos añadir sus dimensiones. Como ya hemos terminado, queremos **ocultar** todo esto, para dejar sólo el **plano final**. Pinchamos en el icono **Activar/desactivar la vista de frames**
+
+![](https://github.com/Obijuan/Freecad-Mechanical/blob/main/wiki/Ejemplo-2D-01-28-techdraw-dimensions.png)  
+
+Si queremos mover la vista, para centrarla o colocarlo en otro sitio, volvemos a pinchar en este mismo icono, movemos la vista, y volvemos a pinchar en el icono para fijar esta vista
+
+En esta **animación** vemos el proceso
+
+![](https://github.com/Obijuan/Freecad-Mechanical/blob/main/wiki/Ejemplo-2D-01-29-techdraw-dimensions.gif)  
 
 
 🚧 TODO 🚧  
 (DEBUG)  
 
 
-Por defecto la fista se ve dentro de un cuadrado punteado, con su nombre y con los vértices como **puntos gordos**. Es en este modo donde podremos añadir sus dimensiones. Si pinchamos en el 
+
 
 
 ### Ejercicio EX-001
