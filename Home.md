@@ -242,7 +242,7 @@ Este es el plano final en SVG:
 
 Desde inkscape también se puede exportar a **PDF**
 
-* **Plano final en PDF**: [Ejemplo-2D-01.pdf](https://github.com/Obijuan/Freecad-Mechanical/blob/main/2D/PDF/Ejemplo-2D-01.pdf)  
+* **Plano final en PDF**: [Ejemplo-2D-01.pdf](https://github.com/Obijuan/Freecad-Mechanical/blob/main/2D/PDF/Ejemplo-2D-01.pdf?raw=true)  
 
 🚧 TODO 🚧  
 (DEBUG)  
