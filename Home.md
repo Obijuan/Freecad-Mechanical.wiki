@@ -514,13 +514,10 @@ En estas figuras hay **taladros circulares** en el interior de la mayoría de la
 
 ### Ejercicio EX-012
 
-🚧 TODO 🚧  
-(DEBUG)  
+* **Plano en PDF**: [Ex-2D-012.pdf](https://github.com/Obijuan/Freecad-Mechanical/blob/main/2D/PDF/Ex-2D-012.pdf?raw=true)  
+* **Solución**: [Ex-2D-012.FCStd](https://github.com/Obijuan/Freecad-Mechanical/raw/refs/heads/main/2D/Ex-2D-012.FCStd)  
 
-* **Plano en PDF**: [](?raw=true)  
-* **Solución**: []()  
-
-![]()
+![](https://github.com/Obijuan/Freecad-Mechanical/blob/main/2D/SVG/Ex-2D-012.svg)
 
 ### Ejercicio EX-xxx
 
@@ -531,6 +528,8 @@ En estas figuras hay **taladros circulares** en el interior de la mayoría de la
 * **Solución**: []()  
 
 ![]()
+
+
 
 # Créditos
 
