@@ -492,7 +492,7 @@ Pinchamos en el **botón de OK** y se fija el ángulo. Vemos cómo ahora tiene u
 
 ![](https://github.com/Obijuan/Freecad-Mechanical/blob/main/2D/SVG/Ex-2D-009.svg)  
 
-## Dibujos con vaciados circulares
+## Circunferencias, arcos, radios y diámetros
 
 En estas figuras hay **taladros circulares** en el interior de la mayoría de las piezas
 
