@@ -41,6 +41,7 @@
     * [Ejercicio Ex-009](#ejercicio-ex-009)  
   * [Circunferencias, arcos, radios y diámetros](#circunferencias-arcos-radios-y-di%C3%A1metros)  
     * [Ejercicio Ex-010](#ejercicio-ex-010)  
+    * [Ejercicio Ex-011](#ejercicio-ex-011)  
 
 # Introducción
 
