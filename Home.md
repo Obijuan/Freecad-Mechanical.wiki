@@ -528,6 +528,16 @@ En estas figuras hay **taladros circulares** en el interior de la mayoría de la
 
 ![](https://github.com/Obijuan/Freecad-Mechanical/blob/main/2D/SVG/Ex-2D-013.svg)
 
+### Ejercicio EX-014
+
+🚧 TODO 🚧  
+(DEBUG)  
+
+* **Plano en PDF**: [](?raw=true)  
+* **Solución**: []()  
+
+![]()
+
 ### Ejercicio EX-xxx
 
 🚧 TODO 🚧  
