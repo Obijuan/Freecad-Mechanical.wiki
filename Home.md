@@ -524,7 +524,7 @@ En estas figuras hay **taladros circulares** en el interior de la mayoría de la
 
 ### Ejercicio EX-013
 
-* **Plano en PDF**: [](https://github.com/Obijuan/Freecad-Mechanical/blob/main/2D/PDF/Ex-2D-013.pdf?raw=true)  
+* **Plano en PDF**: [Ex-2D-013.pdf](https://github.com/Obijuan/Freecad-Mechanical/blob/main/2D/PDF/Ex-2D-013.pdf?raw=true)  
 * **Solución**: [Ex-2D-013.FCStd](https://github.com/Obijuan/Freecad-Mechanical/raw/refs/heads/main/2D/Ex-2D-013.FCStd)  
 
 ![](https://github.com/Obijuan/Freecad-Mechanical/blob/main/2D/SVG/Ex-2D-013.svg)
@@ -535,6 +535,13 @@ En estas figuras hay **taladros circulares** en el interior de la mayoría de la
 * **Solución**: [Ex-2D-014.FCStd](https://github.com/Obijuan/Freecad-Mechanical/raw/refs/heads/main/2D/Ex-2D-014.FCStd)  
 
 ![](https://github.com/Obijuan/Freecad-Mechanical/raw/refs/heads/main/2D/SVG/Ex-2D-014.svg)  
+
+### Ejercicio EX-015
+
+* **Plano en PDF**: [Ex-2D-015.pdf](https://github.com/Obijuan/Freecad-Mechanical/blob/main/2D/PDF/Ex-2D-015.pdf?raw=true)  
+* **Solución**: [Ex-2D-015.FCStd](https://github.com/Obijuan/Freecad-Mechanical/raw/refs/heads/main/2D/Ex-2D-015.FCStd)  
+
+![](https://github.com/Obijuan/Freecad-Mechanical/raw/refs/heads/main/2D/SVG/Ex-2D-015.svg)  
 
 ### Ejercicio EX-xxx
 
