@@ -533,10 +533,10 @@ En estas figuras hay **taladros circulares** en el interior de la mayoría de la
 🚧 TODO 🚧  
 (DEBUG)  
 
-* **Plano en PDF**: [](?raw=true)  
-* **Solución**: []()  
+* **Plano en PDF**: [](https://github.com/Obijuan/Freecad-Mechanical/blob/main/2D/PDF/Ex-2D-014.pdf?raw=true)  
+* **Solución**: [Ex-2D-014.FCStd](https://github.com/Obijuan/Freecad-Mechanical/raw/refs/heads/main/2D/Ex-2D-014.FCStd)  
 
-![]()
+![](https://github.com/Obijuan/Freecad-Mechanical/raw/refs/heads/main/2D/SVG/Ex-2D-014.svg)  
 
 ### Ejercicio EX-xxx
 
