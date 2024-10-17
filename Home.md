@@ -50,6 +50,7 @@
     * [Ejercicio Ex-016](#ejercicio-ex-016)  
     * [Ejercicio Ex-017](#ejercicio-ex-017)  
     * [Ejercicio Ex-018](#ejercicio-ex-018)  
+  * [Perímetros con curvas](#per%C3%ADmetros-con-curvas)  
 
 # Introducción
 
