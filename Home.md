@@ -52,6 +52,8 @@
     * [Ejercicio Ex-018](#ejercicio-ex-018)  
   * [Perímetros con curvas](#per%C3%ADmetros-con-curvas)  
     * [Ejercicio Ex-019](#ejercicio-ex-019)  
+* [Diseño 3D](#dise%C3%B1o-3d)  
+  
 
 # Introducción
 
