@@ -569,6 +569,18 @@ En estas figuras hay **taladros circulares** en el interior de la mayoría de la
 
 ![](https://github.com/Obijuan/Freecad-Mechanical/raw/refs/heads/main/2D/SVG/Ex-2D-018.svg)
 
+## Perímetros con curvas
+
+Los perímetros de estas figuras ya no están compuestos sólo por líneas rectas en diferentes orientaciones, sino también por **curvas** (arcos circulares)
+
+### Ejercicio EX-019
+
+* **Plano en PDF**: [](?raw=true)  
+* **Solución**: []()  
+
+![]()
+
+
 ### Ejercicio EX-xxx
 
 🚧 TODO 🚧  
