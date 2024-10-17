@@ -595,6 +595,27 @@ Los perímetros de estas figuras ya no están compuestos sólo por líneas recta
 ![]()
 
 
+# Diseño 3D
+  
+Ejercicios de planos de figuras en 3D
+
+## Ejercicio EX-3D-001
+
+* **Plano en PDF**: [Ex-3D-001.pdf](https://github.com/Obijuan/Freecad-Mechanical/blob/main/3D/PDF/Ex-3D-001.pdf?raw=true)  
+* **Solución**: [Ex-3D-001.FCStd](https://github.com/Obijuan/Freecad-Mechanical/raw/refs/heads/main/3D/Ex-3D-001.FCStd)  
+
+![](https://github.com/Obijuan/Freecad-Mechanical/raw/refs/heads/main/3D/SVG/Ex-3D-001.svg)  
+
+
+
+## Ejercicio EX-3D-00x
+🚧 TODO 🚧  
+(DEBUG)  
+
+* **Plano en PDF**: [](?raw=true)  
+* **Solución**: []()  
+
+![]()
 
 # Créditos
 
