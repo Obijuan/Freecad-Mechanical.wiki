@@ -577,10 +577,10 @@ Los perímetros de estas figuras ya no están compuestos sólo por líneas recta
 
 ### Ejercicio EX-019
 
-* **Plano en PDF**: [](?raw=true)  
-* **Solución**: []()  
+* **Plano en PDF**: [Ex-2D-019.pdf](https://github.com/Obijuan/Freecad-Mechanical/blob/main/2D/PDF/Ex-2D-019.pdf?raw=true)  
+* **Solución**: [Ex-2D-019.svg](https://github.com/Obijuan/Freecad-Mechanical/raw/refs/heads/main/2D/SVG/Ex-2D-019.svg)  
 
-![]()
+![](https://github.com/Obijuan/Freecad-Mechanical/raw/refs/heads/main/2D/Ex-2D-019.FCStd)  
 
 
 ### Ejercicio EX-xxx
