@@ -594,6 +594,13 @@ Los perímetros de estas figuras ya no están compuestos sólo por líneas recta
 
 ![](https://github.com/Obijuan/Freecad-Mechanical/raw/refs/heads/main/2D/SVG/Ex-2D-020.svg)  
 
+### Ejercicio EX-021
+
+* **Plano en PDF**: [Ex-2D-021.pdf](https://github.com/Obijuan/Freecad-Mechanical/blob/main/2D/PDF/Ex-2D-021.pdf?raw=true)  
+* **Solución**: [Ex-2D-021.FCStd](https://github.com/Obijuan/Freecad-Mechanical/raw/refs/heads/main/2D/Ex-2D-021.FCStd)  
+
+![](https://github.com/Obijuan/Freecad-Mechanical/raw/refs/heads/main/2D/SVG/Ex-2D-021.svg)
+
 ### Ejercicio EX-xxx
 
 🚧 TODO 🚧  
@@ -616,6 +623,7 @@ Ejercicios de planos de figuras en 3D
 * **Solución**: [Ex-3D-001.FCStd](https://github.com/Obijuan/Freecad-Mechanical/raw/refs/heads/main/3D/Ex-3D-001.FCStd)  
 
 ![](https://github.com/Obijuan/Freecad-Mechanical/raw/refs/heads/main/3D/SVG/Ex-3D-001.svg)  
+
 
 
 
